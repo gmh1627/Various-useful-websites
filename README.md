@@ -115,6 +115,7 @@ This repository collects CS/AI related learning resources, commonly used tools, 
 - [Top 65 Machine Learning Interview Questions](https://www.interviewquery.com/p/machine-learning-interview-questions)
 - [开源大模型使用指南](https://github.com/datawhalechina/self-llm/)
 - [通往AGI之路——AI资源](https://www.waytoagi.com/)
+- [BotsTest：机器人与具身智能资源目录](https://botstest.com/)
 - [scikit-learn文档](https://scikit-learn.org/stable/index.html)
 - [动手学强化学习](https://hrl.boyuai.com/)
 - [人工智能：数据与模型安全](https://ai-data-model-safety.github.io/)
